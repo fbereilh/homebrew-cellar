@@ -15,8 +15,8 @@
 class Cellar < Formula
   desc "Agent-first notebook: a live Jupyter workspace with an MCP agent interface"
   homepage "https://github.com/fbereilh/cellar"
-  url "https://github.com/fbereilh/cellar/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "0181010ddaa65a3b545788173b522ef11cfae0df9b70a024df391d7dd0c7cde8"
+  url "https://github.com/fbereilh/cellar/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "076d0d63fc3a3d1dc9344ea88f8cf912957ba5d509f08da7e480e4cc627d10ff"
   license "MIT"
   head "https://github.com/fbereilh/cellar.git", branch: "main"
 
